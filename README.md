@@ -1,4 +1,4 @@
-# microffull — Mini e-commerce en microservicios sobre AWS
+# microffulldemo — Mini e-commerce en microservicios sobre AWS
 
 Proyecto de portafolio: un mini e-commerce (catálogo + pedidos) construido como microservicios
 reactivos en Spring Boot, desplegado en AWS (ECS Fargate) con CI/CD real en Jenkins.
