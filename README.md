@@ -28,3 +28,15 @@ sin servicios gestionados de build).
 Cada servicio es un repo Git independiente (poly-repo), cada uno con su propio `Jenkinsfile`
 que hace build, test, empaqueta la imagen Docker, la sube a ECR y despliega a ECS. `micro-aws-common`
 no se despliega — se publica como artefacto Maven versionado que los otros 4 consumen.
+
+
+<img width="886" height="467" alt="imagen" src="https://github.com/user-attachments/assets/e17c39bb-55cd-4d05-8cf1-3aeff05f822e" />
+<img width="886" height="284" alt="imagen" src="https://github.com/user-attachments/assets/9d113ae3-f530-4c57-9589-57e27c4cc62c" />
+<img width="886" height="151" alt="imagen" src="https://github.com/user-attachments/assets/dd907834-f91f-44f4-b88b-80ea493da1ec" />
+<img width="886" height="323" alt="imagen" src="https://github.com/user-attachments/assets/b4d18323-8d15-45da-8aa8-c3c99ba10b62" />
+<img width="886" height="469" alt="imagen" src="https://github.com/user-attachments/assets/7ed17025-b638-49f7-829d-9b2a8757d54d" />
+
+
+
+
+
