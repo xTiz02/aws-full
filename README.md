@@ -3,9 +3,6 @@
 Proyecto de portafolio: un mini e-commerce (catálogo + pedidos) construido como microservicios
 reactivos en Spring Boot, desplegado en AWS (ECS Fargate) con CI/CD real en Jenkins.
 
-El detalle completo — arquitectura, seguridad, infraestructura AWS, pipeline de Jenkins,
-decisiones de diseño y los problemas reales que aparecieron al desplegarlo — está en
-[`README_CONTEXT.md`](./README_CONTEXT.md).
 
 ## Servicios
 
